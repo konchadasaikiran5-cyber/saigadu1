@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <h3>Material Tailwind</h3>
+    <nav style= "text-align: center;">
+     <a href="./page.html">page</a>
+     <a href="./account.html">account</a>
+     <a href="./docs.html">docs</a>
+    </nav><br><br><br>
+    <section>
+        <h1>Welcome to my Web<br>
+Development<br> Portofolio!</h1>
+<p style="color: grey;">I'm Lily Smith, a passionate web developer<br> based in USA. Here, you'll get a glimpse of my<br> journey in the world of web development, where<br> creativity meets functionality.</p>
+<h4>your email</h4>
+<form>
+    <input type="email" placeholder="enter your email">
+    <button style="background-color: black;color: white;">require offer</button>
+    <p>Read my <u>Terms and Conditions</u></p>
+    <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/image-7.svg" style="margin-left: 50%; margin-top: -50%; height: 400px; width: 400px;">
+</form>
+    </section><br><br>
+    <section>
+        <article style="text-align: center;">
+            <h3><small>my skills<small></h3>
+            <h1>What I do</h1>
+            <p>I'm not just a developer; I'm a digital dreamweaver. Crafting immersive online experiences is not just a job<br> but my calling. Discover below how I can help you.</p>
+        </article>
+     
+    </section><br><br><br><br>
+    <section>
+        <article style="margin-left: 10%;">
+            <h2>Frontend Web Development:</h2>
+            <p>Creating beautiful and functional web<br> experiences is my forte. Using the<br> latest technologies and best<br> practices, I design and build websites<br> that captivate and engage users.</p>
+            <article style="margin-left: 30%; margin-top: -10%;">
+            <h2>Mobile App Development:</h2>
+            <p>I specialize in creating responsive<br> and intuitive mobile apps that work<br> seamlessly across iOS & Android<br> devices. From concept to<br> deployment, I handle every stage of<br> the development process.</p>
+            </article>
+            <article style="margin-left: 60%; margin-top: -11%;">
+                <h2>Technology Stack</h2>
+                <p>I'm well-versed in the industry's most<br> popular frontend technologies,<br> including HTML5, CSS3, JavaScript<br>, and frameworks like React and React<br> Native.</p>
+            </article>
+           
+        </article>
+    </section><br><br><br><br>
+    <section>
+        <article style="margin-left: 10%;">
+            <h2>Web Optimization</h2>
+            <p>Performance matters. I optimize<br> websites and apps for speed,<br> ensuring your users enjoy a fast and<br> responsive experience, which in turn<br> boosts user satisfaction and SEO<br> rankings.</p>
+        </article>
+        <article style="margin-left: 30%; margin-top: -10%;">
+            <h2>User-Centric Design</h2>
+            <p>My development goes hand-in-hand<br> with an eye for design. I create user<br> interfaces that are not only functional<br> but also aesthetically pleasing,<br> providing a seamless and enjoyable<br> user journey.</p>
+        </article>
+        <article style="margin-left: 60%; margin-top: -11%;">
+            <h2>Testing and Quality Assurance</h2>
+            <p>I rigorously test and debug<br> applications to guarantee a bug-free<br> and secure environment for users.<br> Your peace of mind is as important to<br> me as the functionality of your<br> project.</p>
+        </article>
+    </section><br><br><br><br>
+    <section>
+        <article style="text-align: center;">
+            <h1>My Projects</h1>
+            <p>Whether you have a mobile app idea that needs to come to<br> life or a website that requires a facelift, I'm here to turn your<br> digital dreams into reality.</p>
+        </article>
+    </section><br><br><br><br>
+    <section>
+        <article>
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog-1.svg">
+            <h2>Mobile App Development</h2>
+            <p>Mobile app designed to help users<br> discover and explore local<br> restaurants and cuisines.</p>
+            <button style="background-color: black; color: white;">see details</button>
+        </article>
+        <article style="margin-left: 25%; margin-top: -24%;">
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog2.svg">
+            <h2>Landing Page Development</h2>
+            <p>Promotional landing page for a<br> fitness website Summer Campaign.<br> Form development included.</p>
+            <button style="background-color: black; color: white;">see details</button>
+        </article>
+        <article style="margin-left: 50%; margin-top: -24%;">
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog3.svg">
+            <h2>Mobile App Development</h2>
+            <p>Mobile app designed to help users<br> discover and explore local<br> restaurants and cuisines.</p>
+             <button style="background-color: black; color: white;">see details</button>
+
+        </article>
+        <article style="margin-left: 75%; margin-top: -24%;">
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog4.svg">
+            <h2>E-commerce development</h2>
+            <p>Ecommerce website offering<br> access to the latest and greatest<br> gadgets and accessories.</p>
+            <button style="background-color: black; color: white;">see details</button>
+        </article>
+    </section><br><br><br>
+    <section>
+        <article style="text-align: center;">
+            <h1>My Projects</h1>
+            <p>Whether you have a mobile app idea that needs to come to<br> life or a website that requires a facelift, I'm here to turn your<br> digital dreams into reality.</p>
+        </article>
+    </section><br><br><br><br>
+    <section>
+        <article>
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog-1.svg">
+            <h2>Mobile App Development</h2>
+            <p>Mobile app designed to help users<br> discover and explore local<br> restaurants and cuisines.</p>
+            <button style="background-color: black; color: white;">see details</button>
+        </article>
+        <article style="margin-left: 25%; margin-top: -24%;">
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog2.svg">
+            <h2>Landing Page Development</h2>
+            <p>Promotional landing page for a<br> fitness website Summer Campaign.<br> Form development included.</p>
+            <button style="background-color: black; color: white;">see details</button>
+        </article>
+        <article style="margin-left: 50%; margin-top: -24%;">
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog3.svg">
+            <h2>Mobile App Development</h2>
+            <p>Mobile app designed to help users<br> discover and explore local<br> restaurants and cuisines.</p>
+             <button style="background-color: black; color: white;">see details</button>
+
+        </article>
+        <article style="margin-left: 75%; margin-top: -24%;">
+            <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/blog4.svg">
+            <h2>E-commerce development</h2>
+            <p>Ecommerce website offering<br> access to the latest and greatest<br> gadgets and accessories.</p>
+            <button style="background-color: black; color: white;">see details</button>
+        </article>
+    </section><br><br><br><br>
+    <section>
+        <article style="margin-left: 5%;">
+            <h1>My Resume</h1>
+            <p>Highly skilled and creative Web Developer with 5+ years<br> of experience in crafting visually stunning and<br> functionally robust websites and web applications.</p>
+        </article>
+    </section>
+    <article style="margin-left: 60%; margin-top: -5%;">
+        <ul>
+            <li>Bachelor of Science in Computer Science</li>
+            <li>Certified Web Developer</li>
+            <li>Frontend Framework Proficiency Certification</li>
+        </ul>
+    </article><br><br><br>
+    <section>
+        <article style="text-align: center;">
+            <h1>What Clients Say</h1>
+            <p>Discover what clients have to say about their experiences working<br> with me. My client's satisfaction is my greatest achievement!</p>
+        </article>
+    </section><br><br><br>
+    <article style="margin-left: 10%;">
+        <h1>Mobile App Development</h1>
+        <p>I had the pleasure of working with Lily on a critical web<br> development project, and I can confidently say that<br> their expertise and professionalism exceeded my<br> expectations.</p>
+        <strong>Michael - Technical Manager</strong>
+        <p>Marketing @ APPLE INC.</p>
+        <img src="https://themewagon.github.io/Next.js-Tailwind-CSS-Portfolio-Template/image/avatar3.jpg" style="margin-left: 70%; margin-top: -30%; height: 200px ; width: 200px;">
+    </article><br><br><br>
+    <article style="text-align: center;">
+        <h2>POPULAR CLIENTS<h2>
+         <h1>Trusted by over 10,000+clients</h1>  
+    </article><br><br><br>
+</body>
+</html>
